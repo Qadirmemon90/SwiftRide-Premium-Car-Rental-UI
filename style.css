@@ -1,0 +1,126 @@
+       :root { 
+            --accent-orange: #ff4d30; 
+            --dark-bg: #121212; 
+            --soft-bg: #f9f9f9;
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            color: #222; 
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        section { padding: 80px 0; }
+
+        /* Premium Buttons */
+        .btn-rent { 
+            background-color: var(--accent-orange); 
+            color: white; 
+            border-radius: 12px; 
+            padding: 14px 28px; 
+            font-weight: 700; 
+            border: none; 
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+        }
+        .btn-rent:hover { 
+            background-color: #e63e23; 
+            color: white; 
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(255, 77, 48, 0.3); 
+        }
+
+        /* Navbar Customization */
+        .navbar { 
+            padding: 20px 0;
+            background: rgba(255,255,255,0.9) !important;
+            backdrop-filter: blur(10px);
+        }
+        .navbar-brand { font-weight: 800; letter-spacing: -1px; }
+
+        /* Hero Styling */
+        .hero-rental { 
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            padding: 100px 0 140px; 
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        /* Search Box Floating */
+        .search-box { 
+            margin-top: -100px; 
+            background: white; 
+            border-radius: 24px; 
+            box-shadow: 0 25px 50px rgba(0,0,0,0.08); 
+            position: relative; 
+            z-index: 100; 
+            padding: 40px; 
+        }
+
+        /* Car Card Design */
+        .car-card { 
+            border: none; 
+            background: #fff;
+            border-radius: 20px; 
+            transition: 0.4s; 
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+            height: 100%;
+        }
+        .car-card:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+        .car-img-wrapper {
+            height: 200px;
+            overflow: hidden;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        .car-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+        .car-card:hover .car-img-wrapper img { transform: scale(1.1); }
+
+        .car-spec-badge {
+            background: #f1f1f1;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #555;
+        }
+
+        /* Step Icons */
+        .step-icon { 
+            width: 70px; 
+            height: 70px; 
+            line-height: 70px; 
+            background: white; 
+            color: var(--accent-orange); 
+            border-radius: 18px; 
+            font-size: 1.8rem; 
+            margin: 0 auto 25px; 
+            box-shadow: 0 10px 25px rgba(255, 77, 48, 0.15);
+        }
+
+        /* Mobile View Fixes */
+        @media (max-width: 768px) {
+            section { padding: 60px 0; }
+            .display-2 { font-size: 2.8rem !important; }
+            .search-box { padding: 25px; margin-top: -60px; border-radius: 20px; }
+            .hero-rental { padding: 80px 0 100px; }
+            .navbar-brand { font-size: 1.4rem; }
+        }
+
+        /* Glassmorphism for Banner */
+        .promo-banner {
+            background: linear-gradient(45deg, #111, #333);
+            border-radius: 30px;
+            padding: 60px;
+            overflow: hidden;
+            position: relative;
+        }

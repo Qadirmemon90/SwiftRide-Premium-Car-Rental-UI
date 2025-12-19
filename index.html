@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftRide | Premium Car Rentals</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-dark text-white py-2 d-none d-md-block">
+        <div class="container d-flex justify-content-between small opacity-75">
+            <span><i class="bi bi-telephone-fill text-danger me-2"></i> Support: +92 300 1234567</span>
+            <span><i class="bi bi-geo-alt-fill text-danger me-2"></i> Karachi, Lahore, Islamabad</span>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">SWIFT<span class="text-danger">RIDE</span></a>
+            <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#rentalNav">
+                <i class="bi bi-list fs-1"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="rentalNav">
+                <ul class="navbar-nav mx-auto fw-bold text-uppercase" style="font-size: 0.85rem;">
+                    <li class="nav-item"><a class="nav-link px-3" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#fleet">Our Cars</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#booking">Process</a></li>
+                </ul>
+                <div class="d-flex gap-3 align-items-center">
+                    <a href="#" class="text-dark text-decoration-none fw-bold small">Sign In</a>
+                    <button class="btn btn-rent">Register</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-rental text-center">
+        <div class="container">
+            <span class="badge rounded-pill px-3 py-2 mb-3" style="background: rgba(255, 77, 48, 0.1); color: var(--accent-orange);">NEW FLEET AVAILABLE</span>
+            <h1 class="display-2 fw-800 mb-4" style="letter-spacing: -2px;">Save <span class="text-danger">Big</span> On Your <br>Next Adventure</h1>
+            <p class="text-muted fs-5 mb-5 mx-auto" style="max-width: 600px;">Experience premium mobility with SwiftRide. From luxury sedans to rugged SUVs, we have the perfect ride for every journey.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#fleet" class="btn btn-rent">Book Now</a>
+                <a href="#about" class="btn btn-outline-dark px-4 rounded-3 fw-bold">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="search-box">
+            <h5 class="fw-bold mb-4"><i class="bi bi-search me-2 text-danger"></i> Find Your Perfect Car</h5>
+            <form class="row g-3">
+                <div class="col-lg-3 col-md-6">
+                    <label class="form-label small fw-bold text-muted">Car Type</label>
+                    <select class="form-select border-0 bg-light py-3">
+                        <option>SUV & 4x4</option>
+                        <option>Luxury Sedan</option>
+                        <option>Economy Class</option>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <label class="form-label small fw-bold text-muted">Pick-up Location</label>
+                    <div class="input-group bg-light rounded">
+                        <span class="input-group-text bg-transparent border-0"><i class="bi bi-geo-alt"></i></span>
+                        <input type="text" class="form-control border-0 bg-transparent py-3" placeholder="City or Airport">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <label class="form-label small fw-bold text-muted">Pick-up Date</label>
+                    <input type="date" class="form-control border-0 bg-light py-3">
+                </div>
+                <div class="col-lg-3 col-md-6 d-flex align-items-end">
+                    <button type="submit" class="btn btn-rent w-100 py-3">Search Available</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <section id="booking" class="container text-center">
+        <div class="mb-5">
+            <h6 class="text-danger fw-bold text-uppercase" style="letter-spacing: 2px;">Plan Now</h6>
+            <h2 class="display-5 fw-800">Easy 3-Step Booking</h2>
+        </div>
+        <div class="row g-5 mt-2">
+            <div class="col-md-4">
+                <div class="step-icon"><i class="bi bi-car-front-fill"></i></div>
+                <h5 class="fw-bold">1. Choose Car</h5>
+                <p class="text-muted small">Pick from our premium fleet of 50+ latest models.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="step-icon"><i class="bi bi-calendar-check-fill"></i></div>
+                <h5 class="fw-bold">2. Set Date</h5>
+                <p class="text-muted small">Choose your duration with flexible pick-up options.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="step-icon"><i class="bi bi-key-fill"></i></div>
+                <h5 class="fw-bold">3. Start Driving</h5>
+                <p class="text-muted small">Get your keys and start your journey instantly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="fleet" style="background-color: var(--soft-bg);">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h6 class="text-danger fw-bold">MODELS</h6>
+                    <h2 class="fw-800 m-0">Our Rental Fleet</h2>
+                </div>
+                <a href="#" class="btn btn-outline-dark rounded-pill px-4 d-none d-md-block">View All Cars</a>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="car-card">
+                        <div class="car-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=800" alt="Audi">
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="fw-bold mb-0">Audi A4 Premium</h5>
+                            <span class="text-danger fw-800 fs-4">$85<small class="text-muted fs-6">/d</small></span>
+                        </div>
+                        <div class="d-flex gap-2 mb-4">
+                            <span class="car-spec-badge"><i class="bi bi-gear-fill me-1"></i> Auto</span>
+                            <span class="car-spec-badge"><i class="bi bi-fuel-pump-fill me-1"></i> Petrol</span>
+                            <span class="car-spec-badge"><i class="bi bi-people-fill me-1"></i> 5</span>
+                        </div>
+                        <button class="btn btn-rent w-100">Book This Car</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="car-card">
+                        <div class="car-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800" alt="SUV">
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="fw-bold mb-0">Range Rover Sport</h5>
+                            <span class="text-danger fw-800 fs-4">$120<small class="text-muted fs-6">/d</small></span>
+                        </div>
+                        <div class="d-flex gap-2 mb-4">
+                            <span class="car-spec-badge"><i class="bi bi-gear-fill me-1"></i> 4x4</span>
+                            <span class="car-spec-badge"><i class="bi bi-fuel-pump-fill me-1"></i> Diesel</span>
+                            <span class="car-spec-badge"><i class="bi bi-people-fill me-1"></i> 7</span>
+                        </div>
+                        <button class="btn btn-rent w-100">Book This Car</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="car-card">
+                        <div class="car-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Porsche">
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="fw-bold mb-0">Porsche 911 Carrera</h5>
+                            <span class="text-danger fw-800 fs-4">$250<small class="text-muted fs-6">/d</small></span>
+                        </div>
+                        <div class="d-flex gap-2 mb-4">
+                            <span class="car-spec-badge"><i class="bi bi-lightning-charge-fill me-1"></i> Sport</span>
+                            <span class="car-spec-badge"><i class="bi bi-fuel-pump-fill me-1"></i> Petrol</span>
+                            <span class="car-spec-badge"><i class="bi bi-people-fill me-1"></i> 2</span>
+                        </div>
+                        <button class="btn btn-rent w-100">Book This Car</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="promo-banner text-white text-center">
+            <h2 class="display-5 fw-800 mb-3">Download our app to get 20% OFF</h2>
+            <p class="opacity-75 mb-5 fs-5">Manage your bookings, track your ride, and get exclusive mobile deals.</p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <button class="btn btn-light btn-lg px-4 py-3 fw-bold rounded-4"><i class="bi bi-apple me-2"></i> App Store</button>
+                <button class="btn btn-light btn-lg px-4 py-3 fw-bold rounded-4"><i class="bi bi-google-play me-2"></i> Play Store</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 border-top">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h3 class="fw-800 mb-4">SWIFT<span class="text-danger">RIDE</span></h3>
+                    <p class="text-muted small">Premium car rental services in Pakistan. We provide a wide range of luxury and economy cars for your travel needs.</p>
+                    <div class="d-flex gap-3 fs-5 mt-4">
+                        <i class="bi bi-facebook text-muted"></i>
+                        <i class="bi bi-instagram text-muted"></i>
+                        <i class="bi bi-twitter-x text-muted"></i>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="fw-bold mb-4">Company</h6>
+                    <ul class="list-unstyled small text-muted lh-lg">
+                        <li>About Us</li>
+                        <li>Our Fleet</li>
+                        <li>Careers</li>
+                        <li>Blog</li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="fw-bold mb-4">Support</h6>
+                    <ul class="list-unstyled small text-muted lh-lg">
+                        <li>Help Center</li>
+                        <li>Privacy Policy</li>
+                        <li>Terms of Use</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-4">Subscription</h6>
+                    <p class="small text-muted">Subscribe your Email address for latest news & updates.</p>
+                    <div class="input-group">
+                        <input type="text" class="form-control bg-light border-0 py-3" placeholder="Email Address">
+                        <button class="btn btn-rent px-4">Submit</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5 opacity-5">
+            <div class="text-center text-muted small">
+                © 2025 SWIFTRIDE RENTALS. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
